@@ -1,0 +1,43 @@
+{
+  "budget_brl": 500,
+  "min_drop_vs_median_pct": 65,
+  "min_history_days": 5,
+  "max_age_hours": 48,
+  "sources": [
+    {
+      "name": "Promo Magpie - últimas ofertas",
+      "type": "json",
+      "url": "https://promomagpie.com/br/feeds/offers/latest.json",
+      "enabled": true,
+      "discovery_only": false
+    },
+    {
+      "name": "Promo Magpie - atualizações",
+      "type": "json",
+      "url": "https://promomagpie.com/br/feeds/offers/updates.json?days=2",
+      "enabled": true,
+      "discovery_only": false
+    },
+    {
+      "name": "Promo Magpie - produtos com queda",
+      "type": "jsonl_gzip",
+      "url": "https://promomagpie.com/br/feeds/openai-products.jsonl.gz",
+      "enabled": true,
+      "discovery_only": false
+    },
+    {
+      "name": "Google News RSS - relatos de bug",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=%22bug+de+pre%C3%A7o%22+OR+%22erro+de+pre%C3%A7o%22&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "enabled": true,
+      "discovery_only": true
+    },
+    {
+      "name": "Reddit RSS - relatos e cupons",
+      "type": "rss",
+      "url": "https://www.reddit.com/search.rss?q=%22bug+de+pre%C3%A7o%22+OR+%22cupom+cumulativo%22&sort=new",
+      "enabled": true,
+      "discovery_only": true
+    }
+  ]
+}
