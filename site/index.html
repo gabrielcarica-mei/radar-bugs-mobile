@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071b22">
+  <meta name="description" content="Radar independente de possíveis erros de preço e oportunidades excepcionais.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Radar de Bugs</title>
+</head>
+<body>
+  <header class="top">
+    <div><div class="eyebrow">MONITORAMENTO DE OFERTAS</div><h1>Radar de Bugs</h1><p>Oportunidades excepcionais até R$ 500</p></div>
+    <button id="refresh" class="ghost" aria-label="Atualizar">↻</button>
+  </header>
+  <main>
+    <section class="stats">
+      <article><span>Possíveis oportunidades</span><strong id="count">—</strong></article>
+      <article><span>Última coleta</span><strong id="updated">—</strong></article>
+    </section>
+    <section class="notice"><b>Critério rigoroso</b><p>Somente quedas de pelo menos 65% contra histórico próprio de, no mínimo, cinco dias. Ainda exige validação de vendedor, estoque, frete e preço final.</p></section>
+    <div class="section-head"><h2>Candidatos</h2><span id="status">Carregando…</span></div>
+    <div id="offers" class="offers"><div class="empty">Consultando os dados publicados…</div></div>
+    <div class="section-head"><h2>Fontes</h2></div>
+    <div id="sources" class="sources"></div>
+    <footer>O Radar não compra produtos nem confirma checkout automaticamente. A disponibilidade pode mudar antes da abertura do link.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
