@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-09T06:42:50+00:00",
+  "updated_at": "2026-12-09T21:44:51+00:00",
   "budget_brl": 500,
   "candidate_count": 0,
   "sources": [
     {
       "name": "Promo Magpie - últimas ofertas",
       "status": "ok",
-      "items": 141,
-      "checked_at": "2026-12-09T06:42:47+00:00"
+      "items": 147,
+      "checked_at": "2026-12-09T21:44:48+00:00"
     },
     {
       "name": "Promo Magpie - atualizações",
       "status": "ok",
       "items": 0,
-      "checked_at": "2026-12-09T06:42:48+00:00"
+      "checked_at": "2026-12-09T21:44:49+00:00"
     },
     {
       "name": "Promo Magpie - produtos com queda",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://promomagpie.com/br/feeds/openai-products.jsonl.gz",
-      "checked_at": "2026-12-09T06:42:50+00:00"
+      "checked_at": "2026-12-09T21:44:51+00:00"
     },
     {
       "name": "Google News RSS - relatos de bug",
       "status": "ok",
       "items": 8,
-      "checked_at": "2026-12-09T06:42:50+00:00"
+      "checked_at": "2026-12-09T21:44:51+00:00"
     },
     {
       "name": "Reddit RSS - relatos e cupons",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://www.reddit.com/search.rss?q=%22bug+de+pre%C3%A7o%22+OR+%22cupom+cumulativo%22&sort=new",
-      "checked_at": "2026-12-09T06:42:50+00:00"
+      "checked_at": "2026-12-09T21:44:51+00:00"
     }
   ],
   "candidates": [],
@@ -40,49 +40,49 @@
       "title": "Consumidor compra televisão na promoção por erro de preço no site e Justiça obriga loja a entregar o produto - Midiamax",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdFFSR0VKdkF3TnNLcWlWTWNzemVLR3IxczZabXNYRm9GVlZhNkdnM3BJOVdNcEpfbTJ5UTVSekFKczR2dTJCd295dU0xRGptbFlYdWZFd1FQMFJlSUI0Qk1sQ2I3c2pkLWktSmNFYi1kdlVyUnRaOTl1eUstckU4bkgza2JKZHJKeDNtOGlGVVI4ZmxqVzBWbmpsbEkybER2SGpJc1RqMjdVQXNNRTJPYjk2eXEtUFkwaFFsRFdlcmtrUEVKbHZfbjY3ZlRYM1lNbEI3dDVfSXgzOUVJaWpYQzFhU0lhZw?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "Bungie vai oferecer Marathon a quem tirou proveito do erro de preço - Eurogamer.pt",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmM4clBOTlNtQlJQSExKUWIyZ1dqVzdtRmV4Z1BJdzRJa3V2MWt1NnM1bzRtZi14ZjRKb1VuTmt5SlR4WjlGZ2NPRW9MY0VTOHNlZi0za1ZaZlU2dG1YNHNmVHRPcEpNd1B0alcxeldTZUlNaVpKdU5WdDdRRl9Za0lkVTZ1b0ZWSzhxZHhBQXk0b2IwTW9J?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "Fim do erro de preço: Walmart acelera instalação de etiquetas eletrônicas em todas as lojas - TudoCelular.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRkpQM2h3NE1aT05RVXUzTHdtVk43bjNqY1BacXU2bjdCZktYaDBJYld2ejlrMmFHN05JSWpZbUQwV2RycWpoQ1FJcXZPbEEtNEs0emo2RUh5V3BWZ0x4QU9uZU9KYW9GRnM1dVJLcE9vLTV0WnNoT3lDbE5rMUFFRV91M0FGMHlaaGxnbWtSaVRLdkhhdTdvU1VTWFVOdXVaY1JZRFo1cWljalhW?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "Erro na plataforma da Coinbase permite que usuários com US$ 100 saquem US$ 10 mil - InfoMoney",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1YtMjE5cjZkT2JtNHpsdWh2WktHQmpzY0ZNcXVzNGpCUC1xazlOekphc1N1VmV0XzJwWDBBRks1X0kwQVdydDNIZi0zZGFadVFESVRFc2h1NUhXOVFpNnJGWnlJZHFoNHlna3hZcnVSM1Z3al9HWV9CWDkyMnFvSkYydXJMUmFXM3ZiZVBDd0dIVzRSZEYzQ25jdTNObVRxQzd5a2JKR1g3R2R4elRXWVJFdjI1OGZBN0HSAb8BQVVfeXFMUDRsTU43ZFlOaVc3bk1FVGIxTXFWUURoblV5OXVESk9vZHhRbDlGLTBQTHNQb0JpR1AySXEzM05LcHZHRkpINjR5MjdrR3MxRUt4TmEzdEp2OWsteXZ2WkltZXVfaDc4eWs0Y1JKYjN6bW5OYV8ycjhDd2FTQzhzUC1PMG1TeV9QQUppeXNRbVl4bkRUamFxOXVzM3pLWmlGMVJDM0dMUGNma0hUS1RXSlE1MXJvN1VFN21mRFJRQ28?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "A lista do \"Black Fraude\". Saiba quais sites de compras você deve evitar - Globo",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlR1dzl3NmJNS3p6NkxDem9DWWcyQURRQUI0cE9ra1Uxd0xJVW9UNzV4UEJIYXF3WTF6MTg0c2gzWlVtUHFMS1Fua2FiaDE3bm41blBqejZNeldJc2pTdE1hR1Zsc2ZNS0VLYzNrQTZka0xSbTQtdWdHNkN0TUVIN2RJQ2dUY3R4MEliOFUydlVxMEtCRUs3ZmFjYmt0WnRRaXlkSHk4NFM4N3U1SjVRQmRqeDZ4MTF4Qi1aMzlUSEE3TzlEVi1VVlNJcGlySWp1ZG9peWZR?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "Loja pode cancelar compra online por erro de preço? Jurisprudência do TJDFT explica o limite entre oferta vinculante no CDC e erro grosseiro - Olhar Digital",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR2Nhc1RrU3ZQVmdIZWlxNGRnR1o0bGJKZGdHQ3M2Wmt6dWNLd3d3aTFGZ3FPUjBpSExuM29hOE5mZVVyQTlxQzNzUnZZUE1wZ0Q5b0lyNkk5MGxud09HUGRmY2lrLTdxX0dpb1VNT3NJOWw4YUdQRmVwTDU1bUtmaVd4YzVUVHo1ZkFjOHUxX3RmeHBocm5kTVNtdV9sM2pOYmZzTUxTTkF1azRGeXRrb3JTZ2RueEVTemx3cHRKbzFmZ0VtVXp4ZU9RMGdWSkVvMzc4WUFTNXMwVFVUcE0tbkZiRVhpWnIxa1Jab3pCdzA3NEdac205dzdkRjN0WktBYkxWdjBrUWgycnNuY2QyOVpuOUhMVGhSekR6dQ?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "Chevrolet Blazer EV RS: R$ 138.300 de desconto expõe erro de preço - diariodamidia.com.br",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlNYbFZqZGhYTzQ5V1BLN19ZeG5mNi1xZFFXNi1xMGJOOGxhQm02Y2d5VzkwSHJYU1hjaVZ6RUlQZ21ZcjVjdEJxYk1wM2ZMcDVWTndlSjk5NDR6SkJ0dkRsb09LZi14amJ3TGFXc3ZoeFBVdnVwZm9KM1ZTWThlMHhCbEIxWjBSR3pTQUExX1RWUUkyTDVz?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     },
     {
       "title": "Consumidor compra notebook gamer de R$ 8.000 por R$ 800 em promoção na madrugada, a loja cancela a compra alegando \"erro no sistema\" e a Justiça nega a entrega do produto ao cliente - O Antagonista",
       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNelBiRldoRmpXVXRMVUhXOHFUUktSeGJtSHRPbWM1NHcxMFNVdkJLU29Zakxvck1ZNFp2NWxVd2t4cmJFbGR4N0F3S1Ywc0R5bmlhajFYa3RfRnl5enkzdGxXNEtxbFpkaVp2OXRfVVJvLUNiZ3VCNjgycGlTRnZ6M21jcFdRQUJ2ektnbXdNVGlHeXdZSXhNZHVHRlc4TFZFTGNWdzVGcUdhT2pnUi1uSHIyY3hHZGlnNDV5Y0pfVl9CZThrd21UTnZyNlBRWGNLbWxnUjJfazZGWmlVdlZtV1JlVnJCNm9CZ3NRU1hDcXRzZlZNV0RQdWFoNFNuMVA5Mk1CelIwWHU4T3FOM1ZhR1VOMmpPTEFLNjBpalNQRW1MMGZUVUJMRXFLdlhQc1AzWWtnZGNjdmZaWXBodnNUcWJJeFhnQ2JZTE9V?oc=5",
       "source": "Google News RSS - relatos de bug",
-      "last_seen": "2026-12-09T06:42:50+00:00"
+      "last_seen": "2026-12-09T21:44:51+00:00"
     }
   ]
 }
