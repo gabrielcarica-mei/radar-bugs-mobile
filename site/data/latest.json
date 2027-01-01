@@ -1,37 +1,37 @@
 {
-  "updated_at": "2027-01-01T01:53:26+00:00",
+  "updated_at": "2027-01-01T09:01:15+00:00",
   "budget_brl": 500,
   "candidate_count": 0,
   "sources": [
     {
       "name": "Promo Magpie - últimas ofertas",
       "status": "ok",
-      "items": 5,
-      "checked_at": "2027-01-01T01:53:24+00:00"
+      "items": 4,
+      "checked_at": "2027-01-01T09:01:07+00:00"
     },
     {
       "name": "Promo Magpie - atualizações",
       "status": "ok",
       "items": 0,
-      "checked_at": "2027-01-01T01:53:24+00:00"
+      "checked_at": "2027-01-01T09:01:07+00:00"
     },
     {
       "name": "Promo Magpie - produtos com queda",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://promomagpie.com/br/feeds/openai-products.jsonl.gz",
-      "checked_at": "2027-01-01T01:53:25+00:00"
+      "checked_at": "2027-01-01T09:01:08+00:00"
     },
     {
       "name": "Google News RSS - relatos de bug",
-      "status": "ok",
-      "items": 12,
-      "checked_at": "2027-01-01T01:53:26+00:00"
+      "status": "error",
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22bug+de+pre%C3%A7o%22+OR+%22erro+de+pre%C3%A7o%22&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "checked_at": "2027-01-01T09:01:15+00:00"
     },
     {
       "name": "Reddit RSS - relatos e cupons",
       "status": "error",
       "error": "404 Client Error: Not Found for url: https://www.reddit.com/search.rss?q=%22bug+de+pre%C3%A7o%22+OR+%22cupom+cumulativo%22&sort=new",
-      "checked_at": "2027-01-01T01:53:26+00:00"
+      "checked_at": "2027-01-01T09:01:15+00:00"
     }
   ],
   "candidates": [],
